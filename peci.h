@@ -48,6 +48,8 @@ typedef enum
     graniteRapidsD = 0x000A06E0,
     srf = 0x000A06F0,
     sierraForest = 0x000A06F0,
+    cwf = 0x000D06D0,
+    clearWaterForest = 0x000D06D0,
 } CPUModel;
 
 // PECI Status Codes
